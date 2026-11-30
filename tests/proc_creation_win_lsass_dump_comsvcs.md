@@ -11,16 +11,17 @@
 | Result | **Detected** |
 
 ## Run
+```powershell
 Invoke-AtomicTest T1003.001 -TestNumbers 2 -GetPrereqs
 Invoke-AtomicTest T1003.001 -TestNumbers 2
 Invoke-AtomicTest T1003.001 -TestNumbers 2 -Cleanup
+```
 
 ## Results
 - Attack executed 23:14:32; rule alert fired 23:14:47 (high). Worst case latency is one 5-minute rule interval.
 - Matching events by source (incl. cleanup): PowerShell logs 72.7%, Elastic Defend 13.6%, Sysmon 13.6%.
 - Rule matched on process events (Sysmon and Defend). PowerShell log events also contained the attack command but are not covered by this rule.
 - Elastic Defend on the Basic license raised no alert for the dump itself (behavior protection requires Platinum). This rule covered that gap.
-
 
 ## Tuning notes
 - No false positives observed yet. Baseline over several days of normal VM use before promoting status beyond experimental.
