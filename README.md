@@ -8,7 +8,7 @@ against real adversary behavior using **Atomic Red Team** in a home lab.
 
 | Rule | ATT&CK | Level | Tested |
 |---|---|---|---|
-| LSASS Memory Dump via comsvcs.dll | T1003.001 | high | ☐ |
+| LSASS Memory Dump via comsvcs.dll | T1003.001 | high | ☑ |
 | PowerShell Encoded Command | T1059.001, T1027 | medium | ☐ |
 | Run Key Persistence via reg.exe | T1547.001 | medium | ☐ |
 
